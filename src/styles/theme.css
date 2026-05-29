@@ -129,6 +129,11 @@
 
   body {
     @apply bg-background text-foreground;
+    background-image: url('../assets/pet adoption background.png');
+    background-repeat: repeat;
+    background-size: 1440px auto;
+    background-position: top center;
+    background-attachment: fixed;
   }
 
   /**
